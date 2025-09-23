@@ -30,11 +30,19 @@
 
   --button: 500 1.6rem/1.5 var(--ff-serrat);
   --span: 500 1.4rem/1.5 var(--ff-serrat);
+
+  /* padding */
+  --p-lg: 4rem;
 }
 
 html {
   font-size: 62.5%;
   font-family: var(--ff-serrat);
+  color: var(--text);
+}
+
+body {
+  background-color: var(--background);
 }
 
 h1 {
@@ -45,9 +53,20 @@ h2 {
   font: var(--heading2);
 }
 
+a {
+  font: 500 1.6rem/1.5 var(--ff-serrat);
+  text-decoration: none;
+  text-transform: uppercase;
+  color: inherit;
+}
+
 .container {
   width: 100%;
   max-width: 128rem;
   margin-inline: auto;
   padding-inline: 3.2rem;
+}
+
+.py-lg {
+  padding-block: var(--p-lg);
 }
