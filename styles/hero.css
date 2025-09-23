@@ -1,0 +1,94 @@
+#hero {
+  h1 {
+    div {
+      display: inline-block;
+      width: min-content;
+      vertical-align: bottom;
+      height: 8rem;
+      overflow: hidden;
+    }
+
+    span:nth-child(1),
+    span:nth-child(4) {
+      color: var(--snitap-sky-mid);
+    }
+    span:nth-child(2) {
+      color: var(--snitap-joy-mid);
+    }
+    span:nth-child(3) {
+      color: var(--snitap-leaf-mid);
+    }
+
+    span {
+      display: block;
+      animation: slideUp 6s ease infinite;
+    }
+  }
+}
+
+@keyframes slideUp {
+  /* estatico radical */
+  0%,
+  22% {
+    transform: translateY(0);
+  }
+
+  /* bounce divertida */
+  23% {
+    transform: translateY(calc(-8rem - 1.5rem));
+  }
+  25% {
+    transform: translateY(calc(-8rem + 1.5rem));
+  }
+  27% {
+    transform: translateY(calc(-8rem - 0.5rem));
+  }
+  29% {
+    transform: translateY(calc(-8rem + 0.5rem));
+  }
+
+  /* estatico divertida */
+  33%,
+  55% {
+    transform: translateY(-8rem);
+  }
+
+  /* bounce saudável */
+  57% {
+    transform: translateY(calc(-16rem - 1.5rem));
+  }
+  59% {
+    transform: translateY(calc(-16rem + 1.5rem));
+  }
+  61% {
+    transform: translateY(calc(-16rem - 0.5rem));
+  }
+  63% {
+    transform: translateY(calc(-16rem + 0.5rem));
+  }
+
+  /* estatico saudável */
+  66%,
+  88% {
+    transform: translateY(-16rem);
+  }
+
+  /* bounce radical */
+  90% {
+    transform: translateY(calc(-24rem - 1.5rem));
+  }
+  92% {
+    transform: translateY(calc(-24rem + 1.5rem));
+  }
+  94% {
+    transform: translateY(calc(-24rem - 0.5rem));
+  }
+  96% {
+    transform: translateY(calc(-24rem + 0.5rem));
+  }
+
+  /* bounce radical loop */
+  100% {
+    transform: translateY(-24rem);
+  }
+}
