@@ -1,0 +1,46 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* marca */
+  --snitap-sun: #ffcd1e;
+  --snitap-sky-mid: #06b6d4;
+  --snitap-sky-light: #67e8f9;
+  --snitap-joy-mid: #db2777;
+  --snitap-joy-light: #f472b6;
+  --snitap-leaf-mid: #16a34a;
+
+  /* base */
+  --text: #000;
+  --highlights: #000;
+  --background: #fafafa;
+
+  /* tipografia */
+  --ff-syne: "Syne", sans-serif;
+  --ff-serrat: "Montserrat", sans-serif;
+  --ff-inter: "Inter", sans-serif;
+
+  --heading1: 700 6.4rem/1.25 var(--ff-syne);
+  --heading2: 700 4rem/1.2 var(--ff-syne);
+
+  --button: 500 1.6rem/1.5 var(--ff-serrat);
+  --span: 500 1.4rem/1.5 var(--ff-serrat);
+}
+
+html {
+  font-size: 62.5%;
+  font-family: var(--ff-serrat);
+}
+
+h1 {
+  font: var(--heading1);
+}
+
+h2 {
+  font: var(--heading2);
+}
