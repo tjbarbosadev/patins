@@ -1,0 +1,31 @@
+#banner {
+  .scroll {
+    padding-block: 1.6rem;
+    background: linear-gradient(
+      45deg,
+      var(--snitap-sky-light),
+      var(--snitap-joy-light)
+    );
+    background-size: 400%;
+    background-position: 0 50%;
+    animation: gradient 15s ease infinite;
+
+    .rolling {
+      display: flex;
+      gap: 2.4rem;
+      animation: rolling 2s linear infinite;
+    }
+  }
+}
+
+@keyframes gradient {
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes rolling {
+  to {
+    transform: translatex(-13.2rem);
+  }
+}
