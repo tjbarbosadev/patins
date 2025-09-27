@@ -24,15 +24,26 @@
   --ff-syne: "Syne", sans-serif;
   --ff-serrat: "Montserrat", sans-serif;
   --ff-inter: "Inter", sans-serif;
+  --fs-h1: 3.2rem;
+  --fs-h2: 2.4rem;
 
-  --heading1: 700 6.4rem/1.25 var(--ff-syne);
-  --heading2: 700 4rem/1.2 var(--ff-syne);
+  --heading1: 700 var(--fs-h1) / 1.25 var(--ff-syne);
+  --heading2: 700 var(--fs-h2) / 1.2 var(--ff-syne);
 
   --button: 500 1.6rem/1.5 var(--ff-serrat);
   --span: 500 1.4rem/1.5 var(--ff-serrat);
 
   /* padding */
-  --p-lg: 4rem;
+  --p-lg: 2.4rem;
+
+  @media (min-width: 80em) {
+    /* tipografia */
+    --fs-h1: 6.4rem;
+    --fs-h2: 4rem;
+
+    /* padding */
+    --p-lg: 4rem;
+  }
 }
 
 html {
@@ -43,7 +54,6 @@ html {
 
 body {
   background-color: var(--background);
-  overflow-x: hidden;
 }
 
 h1 {

@@ -1,5 +1,6 @@
 #banner {
   .scroll {
+    overflow: hidden;
     padding-block: 1.6rem;
     background: linear-gradient(
       45deg,

@@ -1,0 +1,111 @@
+#gallery {
+  header {
+    text-align: center;
+    flex-direction: column;
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: var(--p-lg);
+
+    span {
+      font: 500 1.2rem/1.5 var(--ff-serrat);
+      text-transform: uppercase;
+    }
+  }
+
+  .content {
+    display: grid;
+    gap: var(--p-lg);
+    object-fit: contain;
+
+    figure {
+      position: relative;
+      border-radius: var(--p-lg);
+      overflow: hidden;
+      line-height: 0;
+      cursor: pointer;
+      animation: image-appear linear backwards;
+      animation-timeline: view();
+      animation-range: 10rem 30rem;
+
+      &[data-delay] {
+        animation-range: 15rem 35rem;
+      }
+
+      & > img {
+        object-fit: cover;
+        transition: all 0.3s ease;
+        height: 25rem;
+        width: 100%;
+        object-position: center;
+      }
+
+      &:hover {
+        & > img {
+          scale: 1.1;
+        }
+
+        figcaption {
+          transform: translateY(0);
+        }
+      }
+
+      figcaption {
+        position: absolute;
+        bottom: 0;
+        padding: var(--p-lg) 3.2rem;
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 0.8rem;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0) 0%,
+          rgba(0, 0, 0, 0.64) 100%
+        );
+        transform: translateY(100%);
+        transition: all 0.3s ease;
+
+        span {
+          color: #fff;
+          font: medium 1.4rem/1.6 var(--ff-serrat);
+        }
+      }
+    }
+
+    @media (min-width: 600px) {
+      grid-template-areas:
+        "A B B"
+        "C C D";
+
+      figure {
+        & > img {
+          height: 40rem;
+        }
+
+        &:nth-child(1) {
+          grid-area: A;
+        }
+
+        &:nth-child(2) {
+          grid-area: B;
+        }
+
+        &:nth-child(3) {
+          grid-area: C;
+        }
+
+        &:nth-child(4) {
+          grid-area: D;
+        }
+      }
+    }
+  }
+}
+
+@keyframes image-appear {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}

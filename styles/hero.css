@@ -3,6 +3,19 @@
   flex-direction: column-reverse;
   align-items: center;
   gap: 3.2rem;
+  overflow: hidden;
+
+  /* variaveis bounce  */
+
+  --base-1: -4rem;
+  --base-2: -8rem;
+  --base-3: -12rem;
+
+  @media (min-width: 80em) {
+    --base-1: -8rem;
+    --base-2: -16rem;
+    --base-3: -24rem;
+  }
 
   > div:nth-child(1) {
     display: flex;
@@ -14,8 +27,12 @@
         display: inline-block;
         width: min-content;
         vertical-align: bottom;
-        height: 8rem;
+        height: 4rem;
         overflow: hidden;
+
+        @media (min-width: 80em) {
+          height: 8rem;
+        }
       }
 
       span:nth-child(1),
@@ -153,61 +170,61 @@
 
   /* bounce divertida */
   23% {
-    transform: translateY(calc(-8rem - 1.5rem));
+    transform: translateY(calc(var(--base-1) - 1.5rem));
   }
   25% {
-    transform: translateY(calc(-8rem + 1.5rem));
+    transform: translateY(calc(var(--base-1) + 1.5rem));
   }
   27% {
-    transform: translateY(calc(-8rem - 0.5rem));
+    transform: translateY(calc(var(--base-1) - 0.5rem));
   }
   29% {
-    transform: translateY(calc(-8rem + 0.5rem));
+    transform: translateY(calc(var(--base-1) + 0.5rem));
   }
 
   /* estatico divertida */
   33%,
   55% {
-    transform: translateY(-8rem);
+    transform: translateY(var(--base-1));
   }
 
   /* bounce saudável */
   57% {
-    transform: translateY(calc(-16rem - 1.5rem));
+    transform: translateY(calc(var(--base-2) - 1.5rem));
   }
   59% {
-    transform: translateY(calc(-16rem + 1.5rem));
+    transform: translateY(calc(var(--base-2) + 1.5rem));
   }
   61% {
-    transform: translateY(calc(-16rem - 0.5rem));
+    transform: translateY(calc(var(--base-2) - 0.5rem));
   }
   63% {
-    transform: translateY(calc(-16rem + 0.5rem));
+    transform: translateY(calc(var(--base-2) + 0.5rem));
   }
 
   /* estatico saudável */
   66%,
   88% {
-    transform: translateY(-16rem);
+    transform: translateY(var(--base-2));
   }
 
   /* bounce radical */
   90% {
-    transform: translateY(calc(-24rem - 1.5rem));
+    transform: translateY(calc(var(--base-3) - 1.5rem));
   }
   92% {
-    transform: translateY(calc(-24rem + 1.5rem));
+    transform: translateY(calc(var(--base-3) + 1.5rem));
   }
   94% {
-    transform: translateY(calc(-24rem - 0.5rem));
+    transform: translateY(calc(var(--base-3) - 0.5rem));
   }
   96% {
-    transform: translateY(calc(-24rem + 0.5rem));
+    transform: translateY(calc(var(--base-3) + 0.5rem));
   }
 
   /* bounce radical loop */
   100% {
-    transform: translateY(-24rem);
+    transform: translateY(var(--base-3));
   }
 }
 
